@@ -6,5 +6,5 @@ __pycache__/
 *.png
 *.mp3
 bot_config.json
-*.md
+stealth_vault_reincarnation_manual.md
 .DS_Store
