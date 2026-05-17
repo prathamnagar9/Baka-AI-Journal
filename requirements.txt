@@ -1,0 +1,11 @@
+python-telegram-bot[job-queue]
+APScheduler
+google-generativeai
+anthropic
+supabase
+python-dotenv
+pydantic
+pytz
+matplotlib
+seaborn
+duckduckgo-search
